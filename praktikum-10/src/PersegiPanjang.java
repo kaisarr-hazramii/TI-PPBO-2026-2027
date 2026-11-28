@@ -1,4 +1,5 @@
-public class PersegiPanjang  extends BangunDatar{
+
+public class PersegiPanjang extends BangunDatar {
     private double panjang;
     private double lebar;
 

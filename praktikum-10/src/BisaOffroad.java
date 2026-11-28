@@ -1,3 +1,3 @@
 public interface BisaOffroad {
-    void jelajahOffroad ();
- }
+    void jelajahOffroad();
+}

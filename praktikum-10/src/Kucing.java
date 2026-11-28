@@ -1,9 +1,11 @@
-public class Kucing extends Hewan{
+public class Kucing extends Hewan {
+
     public Kucing(String nama) {
         super(nama);
     }
-     @Override
+
+    @Override
     public void bersuara() {
-         System.out.println(nama + ":Meong!");
-     }
+        System.out.println(nama + ": Meong!");
+    }
 }
